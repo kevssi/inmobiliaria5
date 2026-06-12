@@ -3,6 +3,7 @@ import { properties, sectionTitles } from './data.js';
 import Breadcrumb from './components/Breadcrumb.jsx';
 import { buildNextHref } from './utils/breadcrumbHistory.js';
 import PropertyCard from './components/PropertyCard.jsx';
+import Logo from './components/Logo.jsx';
 
 const sectionIds = ['inicio', 'propiedades', 'vender', 'servicios', 'contacto'];
 
@@ -44,9 +45,9 @@ function App() {
   }, []);
 
   useEffect(() => {
-    document.title = 'Inmobiliaria del Desierto | Compra, venta y renta de inmuebles';
+    document.title = 'SONMEX Inmobiliaria | Bienes Raíces';
     const description = document.querySelector('meta[name="description"]');
-    const content = 'Inmobiliaria del Desierto — compra, renta y vende propiedades en Sonora, Baja California y el noroeste de México.';
+    const content = 'SONMEX Inmobiliaria — compra, renta y vende propiedades en Sonora, Baja California y el noroeste de México.';
     if (description) {
       description.content = content;
     } else {
@@ -71,17 +72,8 @@ function App() {
     <div>
       <header className="site-header">
         <div className="header-inner container">
-          <a href="#inicio" className="logo">
-            <span className="logo-mark" aria-hidden="true">
-              <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M3 24V11l11-7 11 7v13H3z" fill="currentColor" opacity="0.15" />
-                <path d="M3 24V11l11-7 11 7v13H3z" stroke="currentColor" strokeWidth="1.75" strokeLinejoin="round" />
-                <path d="M10 24v-6h8v6" stroke="currentColor" strokeWidth="1.75" />
-              </svg>
-            </span>
-            <span className="logo-text">
-              Inmobiliaria<span className="logo-dot">del</span>Desierto
-            </span>
+          <a href="#inicio" className="logo" aria-label="SONMEX Inmobiliaria">
+            <Logo height={42} />
           </a>
 
           <nav className="main-nav" aria-label="Principal">
@@ -161,7 +153,7 @@ function App() {
       <section className="info-section" id="contacto">
         <div className="container">
           <h2 className="section-title">Contacto</h2>
-          <p>WhatsApp: <a href="https://wa.me/526531234567">653 123 4567</a> · Correo: contacto@inmobiliariadeldesierto.mx</p>
+          <p>WhatsApp: <a href="https://wa.me/526531234567">653 123 4567</a> · Correo: <a href="mailto:contacto@sonmex.mx">contacto@sonmex.mx</a></p>
         </div>
       </section>
 
@@ -185,7 +177,7 @@ function App() {
               </nav>
             </div>
             <div className="footer-col">
-              <h4>Inmobiliaria del Desierto</h4>
+              <h4>SONMEX Inmobiliaria</h4>
               <nav className="footer-links">
                 <a href={buildNextHref('/vender', '/')} target="_blank" rel="noopener noreferrer">Vender</a>
                 <a href="#contacto">Publicar gratis</a>
@@ -193,7 +185,7 @@ function App() {
               </nav>
             </div>
           </div>
-          <p className="footer-copy">© 2026 Inmobiliaria del Desierto. Inspirado en la experiencia de navegación de portales inmobiliarios.</p>
+          <p className="footer-copy">© 2026 SONMEX Inmobiliaria. Inspirado en la experiencia de navegación de portales inmobiliarios.</p>
         </div>
       </footer>
     </div>

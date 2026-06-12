@@ -1,12 +1,13 @@
 import { useEffect, useState } from 'react';
 import Breadcrumb from '../components/Breadcrumb.jsx';
 import { buildBreadcrumb, buildNextHref } from '../utils/breadcrumbHistory.js';
+import Logo from '../components/Logo.jsx';
 
 function Servicios() {
   const [breadcrumbItems, setBreadcrumbItems] = useState([]);
 
   useEffect(() => {
-    document.title = 'Servicios | Inmobiliaria del Desierto';
+    document.title = 'Servicios | SONMEX Inmobiliaria';
     setBreadcrumbItems(buildBreadcrumb('/servicios'));
   }, []);
 
@@ -14,17 +15,8 @@ function Servicios() {
     <div>
       <header className="site-header">
         <div className="header-inner container">
-          <a href="/" className="logo">
-            <span className="logo-mark" aria-hidden="true">
-              <svg viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M3 24V11l11-7 11 7v13H3z" fill="currentColor" opacity="0.15" />
-                <path d="M3 24V11l11-7 11 7v13H3z" stroke="currentColor" strokeWidth="1.75" strokeLinejoin="round" />
-                <path d="M10 24v-6h8v6" stroke="currentColor" strokeWidth="1.75" />
-              </svg>
-            </span>
-            <span className="logo-text">
-              Inmobiliaria<span className="logo-dot">del</span>Desierto
-            </span>
+          <a href="/" className="logo" aria-label="SONMEX Inmobiliaria">
+            <Logo height={42} />
           </a>
           <nav className="main-nav" aria-label="Principal">
             <a href="/#propiedades" className="nav-link">Propiedades</a>
@@ -60,7 +52,7 @@ function Servicios() {
 
       <footer className="site-footer">
         <div className="container">
-          <p className="footer-copy">© 2026 Inmobiliaria del Desierto.</p>
+          <p className="footer-copy">© 2026 SONMEX Inmobiliaria.</p>
         </div>
       </footer>
     </div>
